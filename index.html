@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Ana Alvarenga | Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>Studio Ana Alvarenga</h1>
+    <h2>Agende seu horario</h2>
+    <p>Preencha todos os campos para continuar</p>
+
+    <form id="formAgendamento">
+
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome" required>
+      </div>
+
+      <div class="campo">
+        <label for="procedimento">Procedimento</label>
+        <select id="procedimento" required>
+          <option value="">Selecione</option>
+          <option value="Limpeza de Pele">Limpeza de Pele (2h)</option>
+          <option value="Nanopigmentação">Nanopigmentação (2h30)</option>
+          <option value="Sobrancelha na Linha">Sobrancelha na Linha (40min)</option>
+          <option value="Sobrancelha na Henna">Sobrancelha na Henna (1h)</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="data">Data</label>
+        <input type="date" id="data" required>
+      </div>
+
+      <div class="campo">
+        <label for="horario">Horário</label>
+        <select id="horario" required>
+          <option value="">Selecione procedimento e data</option>
+        </select>
+      </div>
+
+      <div class="info" id="info"></div>
+
+      <button type="submit" id="btnAgendar">
+        Agendar pelo WhatsApp
+      </button>
+
+    </form>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
